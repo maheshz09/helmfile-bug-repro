@@ -1,2 +1,2 @@
-image: nginx:1.25.0
-secretValue: aGVsbG8xMjM=
+image: nginx:1.26.0
+secretValue: bmV3dmFsdWU0NTY=
