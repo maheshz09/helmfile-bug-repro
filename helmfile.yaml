@@ -1,0 +1,6 @@
+releases:
+  - name: my-app
+    chart: ./charts/my-app
+    namespace: default
+    values:
+      - ./charts/my-app/values.yaml
